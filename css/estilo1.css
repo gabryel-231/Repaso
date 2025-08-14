@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(195, 255, 85);
+    color: black;
+}
+h1{
+    color: red;
+    font-family: monospace;
+}
+p{
+    color: blue;
+    background-color: bisque;
+}
+img{
+    width: 600px;
+    height: 500px;
+}
